@@ -16,7 +16,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Formulário de Categoria</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilo.css">
+    <link rel="icon" type="image/png" href="${pageContext.request.contextPath}/imagens/icone.png">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
 </head>
 <body>
     <%@include file="/home/app/menu.jsp" %>

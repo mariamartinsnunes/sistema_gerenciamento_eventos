@@ -4,7 +4,8 @@
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <title>Login</title>
-        <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilo.css">
+        <link rel="icon" type="image/png" href="${pageContext.request.contextPath}/imagens/icone.png">
+        <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
     </head>
     <body>
         <%
