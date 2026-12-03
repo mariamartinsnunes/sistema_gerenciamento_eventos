@@ -1,3 +1,5 @@
+ -- drop database sg_eventos;
+
 create database if not exists sg_eventos;
 use sg_eventos;
 
@@ -43,4 +45,4 @@ create table participantes (
     foreign key (evento_id) references eventos(id)
 );
 
-insert into usuarios (nome, email, senha, perfil) values ('Administrador', 'admin@eventos.com', SHA2('admin123', 512), 'ADMIN');
+insert into usuarios (nome, email, senha, perfil) values ('Administrador', 'admin@eventos.com', '7fcf4ba391c48784edde599889d6e3f1e47a27db36ecc050cc92f259bfac38afad2c68a1ae804d77075e8fb722503f3eca2b2c1006ee6f6c7b7628cb45fffd1d', 'ADMIN');
