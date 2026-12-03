@@ -32,7 +32,7 @@
                         <th>ID</th>
                         <th>Nome</th>
                         <th>CPF</th>
-                        <th>E-mail</th>
+                        <th>Email</th>
                         <th>Telefone</th>
                         <th>Evento</th>
                         <th>Ações</th>

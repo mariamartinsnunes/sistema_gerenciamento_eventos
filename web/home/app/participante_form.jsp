@@ -51,7 +51,7 @@
                     </div>
 
                     <div class="form-group">
-                        <label for="email">E-mail:</label>
+                        <label for="email">Email:</label>
                         <input type="email" id="email" name="email" value="<%= (part != null) ? part.getEmail() : "" %>"
                                pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
                                title="Digite um e-mail válido" required>

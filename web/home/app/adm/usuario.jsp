@@ -28,7 +28,7 @@
                     <tr>
                         <th>ID</th>
                         <th>Nome</th>
-                        <th>E-mail</th>
+                        <th>Email</th>
                         <th>Perfil</th>
                         <th>Ações</th>
                     </tr>
